@@ -1,9 +1,6 @@
 # Anonymous Remailer with Proof-of-Work
 CPSC 352-04 | Fall 2026 | California State University, Fullerton
 
-## Team members and contributions
-Complete these descriptions as a group before submission.
-
 ## Team Member Contributions
 
 - **Alexander Arciniega** — Verified code functionality, assisted with the development of the presentation script, and contributed to the video presentation.
