@@ -56,6 +56,3 @@ The remailer generates fresh email headers and does not copy sender address or I
 - Proof-of-work raises the cost of bulk messaging, but does not eliminate spam or resource abuse.
 - The spent-proof list grows indefinitely. A crash between writing a message and recording its digest can permit duplicate delivery.
 - Client rejects difficulty above 28 bits; the server's difficulty should be configured to a reasonable positive value.
-
-## Submission hygiene
-Do not include generated `data/`, private logs, `__pycache__/`, or local test artifacts in the submitted source bundle. Keep all four Python filenames unchanged so imports and run commands work.
